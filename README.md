@@ -5,6 +5,10 @@
   <br/>
 
   # 🎬 Cinematic OS
+
+**Official project page:** https://lokeshsaravanan.work/projects/cinematic-os.html  
+**Portfolio:** https://lokeshsaravanan.work/
+
   
   **Autonomous AI creative production intelligence system for elite cinematic content.**
 
